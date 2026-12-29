@@ -6,7 +6,7 @@ Data: dunnhumby "Breakfast at the Frat", 156 weeks (January 2009 to January 2012
 
 ## Notebooks (run in this order)
 
-1. `01_know_your_data.ipynb` - cleaning and EDA
+1. `01_eda.ipynb` - cleaning and EDA
 2. `02_price_elasticity.ipynb` - regression with controls, elasticity per product
 3. `03_demand_forecasting.ipynb` - simple methods vs machine learning
 4. `04_price_optimization.ipynb` - best price, sensitivity, how to test it
